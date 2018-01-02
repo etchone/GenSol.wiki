@@ -45,3 +45,5 @@ When the parser found a switcher in a module, it will run the expression under
  kind of modules merges. If none is matched, it will use the default one.
 
 Any other kind of matching result will be recognized as an error.
+
+[Last page](/H1KHC/GenSol/wiki/Task)

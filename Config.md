@@ -23,3 +23,7 @@ This feild indicates where the source files are stored
 
 ### distDir \[string]
 This feild indicates where to generate output files
+
+[Last page](/H1KHC/GenSol/wiki/General)
+
+[Next page](/H1KHC/GenSol/wiki/Compiler&Linker)

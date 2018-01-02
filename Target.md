@@ -20,3 +20,7 @@ Indicate the source files. The srcR is using regex to indicate files.
 ### compiler / linker / config [string] (optional)
 Indecate the compiler / linker / config the target will use. If left blank,
  they will be set default(global).
+
+[Last page](/H1KHC/GenSol/wiki/Compiler&Linker)
+
+[Next page](/H1KHC/GenSol/wiki/Task)

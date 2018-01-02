@@ -17,3 +17,7 @@ If this feild appears(or there is only one task), this task will be set default.
 
 ### target [string / array of string] (merge)
 This feild indicates which targets will be generated.
+
+[Last page](/H1KHC/GenSol/wiki/Target)
+
+[Next page](/H1KHC/GenSol/wiki/switcher)

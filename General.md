@@ -79,3 +79,7 @@ if this feild is not indicated, the program will check:
 
 This feild is used to order the dependence of targets and tasks, and is 
  directly written to makefile.
+
+[Last page](/H1KHC/GenSol/wiki/Home)
+
+[Next page](/H1KHC/GenSol/wiki/Config)
