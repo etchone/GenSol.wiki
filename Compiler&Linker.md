@@ -39,3 +39,7 @@ This feild indicates the output flag
 
 ### compileFlag / linkFlag \[string / array of string] (optional, merge)
 These feild indicates extra flags
+
+[Last page](/H1KHC/GenSol/wiki/Config)
+
+[Next page](/H1KHC/GenSol/wiki/Target)
