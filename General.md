@@ -1,20 +1,18 @@
-
 >
 > Notice:  
 > The header of the feilds' introduction is like this:
 > 
-> #### NAME \[...] \(...)
+> ### NAME \[...] \(...)
 > 
 > In the square bracket '\[]' it's the type in json file.
 >
-> The round bracket '\()' shows some other informations:
+> The round bracket '\()' shows some other information:
 > - `optional`: the feild can be ignored
 > - `merge`: when merging \(described in General.base), the feild will be 
 >            added to its bases' same feild. If this tag isn't shown,
 >            it will override its bases' same feild
 >
 
-### General
 This program loads json\(s) to generate makefile.
 
 The json file's root is an array of modules \(also called objects).
@@ -46,7 +44,7 @@ Each module should have a type and a name.
 
 And of course, different module has different other feilds.
 
-#### type \[string]
+### type \[string]
 The module's type shows what it is used to.
 
 Currently supported type:
@@ -58,15 +56,15 @@ Currently supported type:
 
 Their functions are listed below.
 
-#### name \[string] \(optional)
+### name \[string] \(optional)
 The name is needed in each module, but if user doesn't indicate its name,
 it will still have a default name: global.
 
-#### base \[string / array of string] \(optional)
+### base \[string / array of string] \(optional)
 
 Notice that this feild present differently based on which type the module is!
 
-**(In config, compiler, linker)**
+**(In most modules)**
 
 Ths program uses a simple method to handle modules' relationship.  
 That is, to merge it's base's feild with its own feild.  
@@ -76,3 +74,8 @@ Usually, the module will have one or a list of base modules,
 if this feild is not indicated, the program will check:
 - if this module is global, then it's base is empty
 - else it's base is set to the global
+
+**(In target and task)**
+
+This feild is used to order the dependence of targets and tasks, and is 
+ directly written to makefile.

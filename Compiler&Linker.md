@@ -34,8 +34,8 @@ In generating makefile, this module is to output the .c/.cpp -> .o relation
 ### executableName \[string]
 This feild indicates the executable's name
 
-### outputFlag \[string] (optional)
+### outputFlag \[string] (optional, merge)
 This feild indicates the output flag
 
-### compileFlag / linkFlag \[string / array of string] (optional)
+### compileFlag / linkFlag \[string / array of string] (optional, merge)
 These feild indicates extra flags
