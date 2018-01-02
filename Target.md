@@ -7,7 +7,7 @@ Example:
     "type":"target",
     "name":"helloworld",
     "src":"helloworld.cpp",
-    "srcR":".*\.cpp",
+    "srcR":".*\\.cpp",
     "compiler":"global",
     "linker":"global",
     "config":"global"
