@@ -6,7 +6,8 @@ A simple config module is like this:
 {
     "type":"config",
     "includeDir":"include",
-    "srcDir":"src",
+    "srcDir":"example/",
+    "srcDirR":"src",
     "distDir":"bin/"
 }
 ```
@@ -18,8 +19,10 @@ It shows:
 ### includeDir \[string / array of string] (merge)
 This feild indicates where the extra header files are saved
 
-### srcDir \[string / array of string] (merge)
-This feild indicates where the source files are stored
+### srcDir / srcDirR \[string / array of string] (merge)
+This feild indicates where the source files are stored.
+The one with the follow 'R' indicates that files in the subdirs should be
+ contained as well.
 
 ### distDir \[string]
 This feild indicates where to generate output files

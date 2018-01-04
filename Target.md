@@ -17,9 +17,14 @@ Example:
 ### src / srcR [string / array of string] (optional, merge)
 Indicate the source files. The srcR is using regex to indicate files.
 
-### compiler / linker / config [string] (optional)
-Indecate the compiler / linker / config the target will use. If left blank,
- they will be set default(global).
+Notice that if **both** are not set, the srcR will use the default: [".*\\.cpp", ".*\\.c"]
+
+### compiler / linker / config [string / array of string] (optional)
+Indecate the compilers / linkers / configs the target will use. If left blank,
+ they will be set default(global). This is implemented by creating a new 
+ module (not registered, so you don't need to worry about module name
+ confliction) and set its base to them, so the later ones have the top
+ priority.
 
 [Last page](/H1KHC/GenSol/wiki/Compiler&Linker)
 
